@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>API Productos - Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🛒 Gestión de Productos</h1>
+
+    <!-- FORMULARIO -->
+    <div class="card">
+        <h2>Crear Producto</h2>
+        <input type="text" id="nombre" placeholder="Nombre del producto">
+        <input type="number" id="precio" placeholder="Precio">
+        <button onclick="crearProducto()">Guardar</button>
+    </div>
+
+    <!-- LISTA -->
+    <div class="card">
+        <h2>Lista de Productos</h2>
+        <button onclick="cargarProductos()">Cargar Productos</button>
+        <ul id="lista"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
